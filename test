@@ -1,0 +1,95 @@
+getgenv().NullKaitun = {
+  -- out fram
+  
+  out fram level= true,
+  out fram level = false,
+  out fram mele = true,
+  out fram mele = false.
+  
+  --out nhận nhiệm vụ
+  nhận nhiệm vụ = true,
+  nhận nhiệm vụ = false.
+  
+  --out lấy vũ khí sea 1
+  katana = true,fetch time = 5giây
+  katana = false,
+  out nhận nhiệm vụ qua sea 2 = true/false,
+  out fram boss ice = true/false,
+  out que sea 2 = true/false.
+ 
+ --  sea 2
+  out fram râu đen = true/false,
+  out đánh nhà máy = true/false, khi nó xuất hiện
+  out up tộc đang dùng v2 = true/false,
+  out up tộc đang dùng v3 = true/false,
+  out nhận nhiệm vụ thằng tóc xanh lá = true/false,
+  out đánh rip_inra = true/false,
+  out qua sea 3 = true/false,
+  
+ --out lấy vũ khí sea 3
+  out fram edit = time appears,
+  out nhận nhiệm vụ edit = time appears.
+  out fram beri = true/false,
+  out lấy yama = true/false,
+  out đánh Rip_inra = true/false,
+  out fram dough kinh v1 = true/false,
+  out fram dough kinh v2 = true/false.
+  
+  -- out đánh nhanh
+  out click = true,
+  out click = false,
+  out click = 0,1.monster paintings.heath = 0
+  
+  -- random
+  out random = true,
+  out random = false,
+  out lưu trữ = true,
+  out lưu trữ = false,
+  
+  --raid
+  tự mua chíp = true,
+  tự mua chíp = false,
+  bắt đầu = true,
+  bắt đầu = false,
+  out đánh quái = true,
+  out đánh quái = false,
+  out fly island 1 = true,
+  out fly island 1 = false,
+  out fly island 2 = true,
+  out fly island 2 = false,
+  out fly island 3 = true,
+  out fly island 3 = false,
+  out fly island 4 = true,
+  out fly island 4 = false,
+  out fly island 5 = true,
+  out fly island 5 = false,
+  
+  -- out lấy võ 
+  [dark left] = 150,000 beli,true/false,
+  [võ điện] = 500,000 beli,true/false,
+  [võ người cá] = 750,000 beli,true/false,
+  [superhuman] = 3,000,000 beli,true/false,
+  [võ chân v2] = 5,000,000 beli + 5,000f,true/false,
+  [võ điện v2] = 5,000,000 + 5,000f + bay về dinh thự = true/false,
+  [võ cá v2] = 5,000,000 beli + 5,000f + đánh boss lấy chìa khóa trao NPC = true/false.
+ [godhuman] = võ điện,võ chân,võ cá v2 và superhuman + 5,000,000 beli + 5,000f
+ 
+ out làm nhiệm vụ guitar 
+ out nhận nhiệm vụ soul guitar = true/false,
+ out đánh zombie cùng 1 lúc =  true/false,
+ out chọn mộ nhiều = true false,
+ out nói chuyện với npc ghost = true/false,
+ out chỉnh thanh = true/false, chọn đúng
+ out chọn đúng theo màu = true/false, tránh bị lỗi
+ out lấy guitar = true/false,
+ out fram soul guitar = true/false,
+ 
+ -- out antiban
+  antiban = true/false. tránh gặp admin
+  encounter scan will write speed = 0.1mili.
+  
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/nguyenminhtrieu04062012-crypto/Fgf/refs/heads/main/hehe"))()
+  end
+     end
+         end
+  
